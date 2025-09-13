@@ -22,6 +22,9 @@ The uncontrolled system is analyzed through:
 - Root locus plots
 - Step response analysis
 
+![Uncrontrolled Root Locus](output/root_locus_uncontrolled.png "Uncrontrolled Root Locus")
+![Uncontrolled time response](output/step_response_uncontrolled.png "Uncontrolled time response")
+
 ### 2. Performance Requirements
 
 The controller tuning aims to satisfy specific closed-loop system requirements:
@@ -60,6 +63,8 @@ The project uses SciPy's dual_annealing implementation, which:
 
 The algorithm efficiently navigates the complex search space to find near-optimal PID gains that minimize the cost function.
 
+![Cost history](output/cost_function_history.png "Cost history")
+
 ### 6. Visualization and Analysis
 
 The project includes comprehensive visualization tools:
@@ -69,6 +74,8 @@ The project includes comprehensive visualization tools:
 - Performance metrics comparison between requirements and achieved results
 
 The animation is saved as an MP4 file for further analysis and presentation purposes.
+
+![Evolution](output/pid_animation.gif "PID parameters evolution")
 
 ## Results
 
@@ -110,3 +117,8 @@ The approach can be extended to different plants by modifying:
 - Optimization algorithm parameters
 
 This makes the method applicable to a wide range of control engineering problems beyond the specific example presented.
+
+## Useful links
+[https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.dual_annealing.html](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.dual_annealing.html)
+[https://python-control.readthedocs.io/en/0.10.2/](https://python-control.readthedocs.io/en/0.10.2/)
+[https://matplotlib.org/stable/api/animation_api.html](https://matplotlib.org/stable/api/animation_api.html)
